@@ -30,9 +30,11 @@ Prefer downloading a reviewed copy and using the batch launcher. A direct PowerS
 
 ## Fay-hub Image Lab (separate test)
 
-Win11 Creator is temporarily unavailable in the main app. The **[Image Lab test ZIP](Fay-hub-Image-Lab-Windows11-Test.zip)** is a separate, read-only Windows 11 x64 test and is not a replacement for Fay-hub. On the ZIP's GitHub page, choose **Download raw file**, extract it into a new folder, run **Run Fay-hub Image Lab.bat**, and begin with **Check with Windows**. The three comparison tabs cover wimlib, ManagedDism, and the separate DISMTools app. The ZIP includes its source and instructions, but no third-party binaries. It can inspect editions; it cannot edit or build an ISO. Offline checks passed; it has not been run on Windows.
+The **[Image Lab Startup Test 2 ZIP](Fay-hub-Image-Lab-Startup-Test-2.zip)** is a separate, read-only Windows 11 x64 diagnostic, not a replacement for Fay-hub. It updates the Windows startup checks and shows a distinct `LAB-` code if a check fails. **Native Windows confirmation is pending; 39 offline checks passed.**
 
-ZIP SHA-256: `d31ff827771f584f88d9807b01beeedde9cce4abbc8eb54c74b0d1d8f4c71438`.
+Download the ZIP from its GitHub file page with **Download raw file**, extract it into a new folder, and run **`Run Fay-hub Image Lab.bat`**. Choose your ISO and begin with **Check with Windows**, which needs no extra tool downloads. If startup stops, share only the line beginning with `LAB-`. The comparison tabs cover wimlib, ManagedDism, and the separate DISMTools app. The ZIP includes source and instructions, but no third-party binaries. It can inspect editions; it cannot edit or build an ISO.
+
+ZIP SHA-256: `02e86deb316e38055d3575e82355fde6d2956eb9d5aeecdb5faf5788458507a3`.
 
 ## Linux: use a Windows VM
 
