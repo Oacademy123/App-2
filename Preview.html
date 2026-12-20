@@ -83,5 +83,6 @@ $('gear').onclick=()=>{$('menu').hidden=!$('menu').hidden;};document.addEventLis
 for(const b of document.querySelectorAll('[data-msg]'))b.onclick=()=>{msg(b.dataset.msg);$('menu').hidden=true;};
 $('theme').onclick=()=>{theme=!theme;for(const[k,v]of Object.entries(theme?{base:'#171719',panel:'#202024',tile:'#2d2d32',line:'#55545b',gold:'#f3d89a'}:{base:'#111113',panel:'#19191d',tile:'#232327',line:'#414045',gold:'#e9c374'}))document.documentElement.style.setProperty('--'+k,v);};
 $('font').onclick=()=>{font=(font+1)%3;document.documentElement.style.setProperty('--scale',[13,15,17][font]+'px');};
+$('exit-app').onclick=()=>msg('Exit closes the Windows app. Close this browser tab to leave the preview.');
 const hash=location.hash.slice(1);if(hash==='install'||hash==='settings'){selected=new Set(['Brave.Brave','Mozilla.Firefox','OpenWhisperSystems.Signal']);}navigate(hash==='settings'?'install':hash);if(hash==='settings')$('menu').hidden=false;
 </script></body></html>
